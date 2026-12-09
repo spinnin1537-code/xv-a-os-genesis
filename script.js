@@ -1,8 +1,7 @@
 // PERSONALIZA ESTOS DATOS cuando tengas la información definitiva.
 const EVENT_DATE = new Date("2027-01-03T18:00:00-06:00"); // Cambia 18:00 por la hora real.
 const MAPS_URL = ""; // Pega aquí el enlace de Google Maps del Club de Leones correcto.
-const RSVP_URL = ""; // Pega aquí el enlace de tu formulario de confirmación.
-const MUSIC_FILE = ""; // Opcional: nombre de un archivo MP3 que subas al repositorio, por ejemplo "musica.mp3".
+const MUSIC_FILE = "musica.mp3"; // Sube tu MP3 con este nombre a la raíz del repositorio.
 
 const $ = (id) => document.getElementById(id);
 function updateCountdown() {
@@ -28,12 +27,6 @@ if (MAPS_URL) {
   $("mapsNote").textContent = "Abre la ubicación en Google Maps.";
 } else {
   $("mapsLink").hidden = true;
-}
-if (RSVP_URL) {
-  $("rsvpLink").href = RSVP_URL;
-  $("rsvpNote").textContent = "Confirma tu asistencia en el formulario.";
-} else {
-  $("rsvpLink").hidden = true;
 }
 const audio = $("bgMusic");
 const musicButton = $("musicToggle");

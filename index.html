@@ -39,6 +39,35 @@
       <p class="venue-note">Una noche para recordar, en compañía de quienes más quiero.</p>
     </section>
 
+
+    <section class="family-section section">
+      <p class="eyebrow">CON LA BENDICIÓN DE DIOS Y EL AMOR DE MI FAMILIA</p>
+      <h2>Mis padres</h2>
+      <div class="parents">
+        <div><span>PAPÁ</span><strong>Domingo Alegría Martínez</strong></div>
+        <div class="parent-divider">✦</div>
+        <div><span>MAMÁ</span><strong>Claudia Inés González Blanco</strong></div>
+      </div>
+      <div class="verse">
+        <span class="verse-mark">❝</span>
+        <p>«Acuérdate de tu Creador en los días de tu juventud...»</p>
+        <strong>Eclesiastés 12:1</strong>
+        <small>Reina-Valera 1960</small>
+      </div>
+    </section>
+
+    <section class="gallery-section section">
+      <p class="eyebrow">RECUERDOS DE UN CUENTO ENCANTADO</p>
+      <h2>Un mundo <em>de fantasía</em></h2>
+      <p class="copy">Un pequeño rincón para imágenes que hacen especial esta celebración.</p>
+      <div class="gallery">
+        <img src="imagenes/foto-1.jpg" alt="Imagen decorativa de la celebración" onerror="this.classList.add('missing');this.alt='Agrega aquí foto-1.jpg';">
+        <img src="imagenes/foto-2.jpg" alt="Imagen decorativa de la celebración" onerror="this.classList.add('missing');this.alt='Agrega aquí foto-2.jpg';">
+        <img src="imagenes/foto-3.jpg" alt="Imagen decorativa de la celebración" onerror="this.classList.add('missing');this.alt='Agrega aquí foto-3.jpg';">
+      </div>
+      <p class="tiny-note">Las fotografías se pueden agregar después, sin cambiar el enlace de la invitación.</p>
+    </section>
+
     <section class="countdown-section section">
       <p class="eyebrow">EL CUENTO ESTÁ POR COMENZAR</p>
       <h2>Falta muy poco</h2>
@@ -67,13 +96,27 @@
       <p class="tiny-note" id="mapsNote">La ubicación exacta se agregará próximamente.</p>
     </section>
 
-    <section class="rsvp section">
+    <section class="rsvp section" id="confirmacion">
       <div class="rsvp-frame">
         <p class="eyebrow">TU PRESENCIA HARÁ LA MAGIA</p>
         <h2>¿Me acompañas?</h2>
-        <p class="copy">Será un honor contar contigo en esta noche tan especial.</p>
-        <a class="button" id="rsvpLink" href="#" target="_blank" rel="noopener">CONFIRMAR ASISTENCIA <span>✦</span></a>
-        <p class="tiny-note" id="rsvpNote">Pronto podrás confirmar tu asistencia aquí.</p>
+        <p class="copy">Por favor, déjanos tu nombre y confirma si podrás acompañarnos.</p>
+        <form class="rsvp-form" action="https://formsubmit.co/spinnin11771@gmail.com" method="POST">
+          <input type="hidden" name="_subject" value="Confirmación de asistencia - XV de Génesis">
+          <input type="hidden" name="_template" value="table">
+          <label for="guestName">Tu nombre</label>
+          <input id="guestName" type="text" name="Nombre del invitado" placeholder="Escribe tu nombre completo" required maxlength="100">
+          <label for="attendance">¿Nos acompañarás?</label>
+          <select id="attendance" name="Asistencia" required>
+            <option value="" disabled selected>Selecciona una opción</option>
+            <option value="Sí, asistiré">¡Sí, ahí estaré!</option>
+            <option value="No podré asistir">No podré asistir</option>
+          </select>
+          <label for="guestMessage">Mensaje para Génesis (opcional)</label>
+          <textarea id="guestMessage" name="Mensaje" rows="3" placeholder="Escribe un mensaje..."></textarea>
+          <button class="button submit-button" type="submit">ENVIAR CONFIRMACIÓN <span>✦</span></button>
+        </form>
+        <p class="tiny-note">Al enviar, se abrirá el servicio seguro de confirmaciones para registrar tu respuesta.</p>
       </div>
     </section>
   </main>

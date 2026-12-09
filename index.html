@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#160d13">
+  <meta name="description" content="Una noche encantada. XV años de Génesis Alegría González.">
+  <title>XV años · Génesis Alegría González</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="grain"></div>
+  <header class="hero">
+    <div class="hero-glow"></div>
+    <div class="rose-orbit" aria-hidden="true"><div class="rose">✿</div><span class="orbit orbit-one"></span><span class="orbit orbit-two"></span></div>
+    <p class="eyebrow">UNA NOCHE ENCANTADA</p>
+    <h1>Génesis <em>Alegría</em><br><span>González</span></h1>
+    <div class="gold-rule"><span>✦</span></div>
+    <p class="intro">Hay noches que parecen sacadas de un cuento…<br>y esta será una de ellas.</p>
+    <a class="scroll-cue" href="#invitacion">DESCUBRE LA INVITACIÓN <span>↓</span></a>
+  </header>
+
+  <main>
+    <section class="invitation section" id="invitacion">
+      <p class="eyebrow">CON EL CORAZÓN LLENO DE ILUSIÓN</p>
+      <h2>Quiero compartir<br><em>mi noche especial</em></h2>
+      <p class="copy">Acompáñame a celebrar mis XV años. Será una velada de magia, música y recuerdos que brillarán para siempre.</p>
+      <div class="date-card">
+        <span class="date-label">DOMINGO</span>
+        <strong class="day">03</strong>
+        <span class="month">ENERO</span>
+        <span class="year">2027</span>
+      </div>
+      <p class="venue-label">LUGAR DE CELEBRACIÓN</p>
+      <h3>Club de Leones</h3>
+      <p class="venue-note">Una noche para recordar, en compañía de quienes más quiero.</p>
+    </section>
+
+    <section class="countdown-section section">
+      <p class="eyebrow">EL CUENTO ESTÁ POR COMENZAR</p>
+      <h2>Falta muy poco</h2>
+      <div class="countdown" aria-label="Cuenta regresiva">
+        <div><strong id="days">--</strong><span>DÍAS</span></div>
+        <div><strong id="hours">--</strong><span>HORAS</span></div>
+        <div><strong id="minutes">--</strong><span>MIN</span></div>
+        <div><strong id="seconds">--</strong><span>SEG</span></div>
+      </div>
+    </section>
+
+    <section class="details section">
+      <p class="eyebrow">DETALLES DE LA VELADA</p>
+      <h2>Una noche <em>de ensueño</em></h2>
+      <div class="detail-grid">
+        <article class="detail">
+          <span class="detail-icon">✧</span><h3>Recepción</h3>
+          <p>Club de Leones</p><small>Hora por confirmar</small>
+        </article>
+        <article class="detail">
+          <span class="detail-icon">❖</span><h3>Vestimenta</h3>
+          <p>Formal</p><small>Viste para una noche especial</small>
+        </article>
+      </div>
+      <a class="button button-outline" id="mapsLink" href="#" target="_blank" rel="noopener">VER UBICACIÓN <span>↗</span></a>
+      <p class="tiny-note" id="mapsNote">La ubicación exacta se agregará próximamente.</p>
+    </section>
+
+    <section class="rsvp section">
+      <div class="rsvp-frame">
+        <p class="eyebrow">TU PRESENCIA HARÁ LA MAGIA</p>
+        <h2>¿Me acompañas?</h2>
+        <p class="copy">Será un honor contar contigo en esta noche tan especial.</p>
+        <a class="button" id="rsvpLink" href="#" target="_blank" rel="noopener">CONFIRMAR ASISTENCIA <span>✦</span></a>
+        <p class="tiny-note" id="rsvpNote">Pronto podrás confirmar tu asistencia aquí.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-rose">✿</div>
+    <p>Con cariño,</p>
+    <strong>Génesis Alegría González</strong>
+    <span>XV · 03.01.2027</span>
+  </footer>
+
+  <button class="music-toggle" id="musicToggle" type="button" aria-label="Activar música">♫ <span id="musicText">Música</span></button>
+  <audio id="bgMusic" loop></audio>
+  <script src="script.js"></script>
+</body>
+</html>
